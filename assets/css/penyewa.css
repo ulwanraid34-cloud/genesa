@@ -1,0 +1,20 @@
+/* Gaya sidebar & topbar bersama untuk semua halaman penyewa (menimpa CSS inline tiap halaman). */
+.sidebar{width:290px;background:#0e192b;color:#fff;padding:30px 18px;position:fixed;height:100vh;overflow-y:auto}
+.sidebar-brand,.sidebar .logo{text-align:center;font-size:28px;font-weight:700;margin-bottom:55px;color:#fff}
+.sidebar-menu a,.sidebar .menu a{display:block;color:#fff;text-decoration:none;padding:16px 20px;margin-bottom:8px;border-radius:35px;font-size:16px;white-space:nowrap;transition:.2s}
+.sidebar-menu a:hover,.sidebar-menu a.active,.sidebar .menu a:hover,.sidebar .menu a.active{background:#b19264;color:#fff}
+.sidebar-menu a span,.sidebar .menu a span{display:inline-block;width:26px;margin-right:10px;text-align:center;font-size:21px;vertical-align:-2px}
+.sidebar .logout-link{margin-top:35px}
+.dashboard-topbar h2,.header h1{font-size:26px}
+@media(max-width:700px){.sidebar{position:relative;width:100%;height:auto}}
+
+.barang-foto img{mix-blend-mode:multiply}
+
+.dashboard-main{margin-left:290px;width:calc(100% - 290px)}
+.stat-icon,.summary-icon{width:72px;height:72px;font-size:34px;border-radius:20px}
+.stat-card h3,.summary-card h3{font-size:34px}
+@media(max-width:700px){.dashboard-main{margin-left:0;width:100%}}
+
+.sidebar-brand,.sidebar .logo{display:flex;flex-direction:column;align-items:center;gap:12px}
+.sb-chip{display:flex;align-items:center;justify-content:center;overflow:hidden;width:84px;height:84px;border-radius:24px;background:#fff;padding:7px;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.sb-chip img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
